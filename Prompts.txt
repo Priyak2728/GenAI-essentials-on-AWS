@@ -1,0 +1,139 @@
+Product Description Prompt: 
+===========================
+Write a compelling product description for a “Premium Laptop Backpack” targeted at working professionals. Highlight durability, water resistance, and laptop protection features. Mention high-quality polyester, 15.6” laptop compatibility, and ergonomic straps. Tone: premium and minimalist. End with a call to action.
+
+
+Chat- Interface
+====================
+"Write a short sci-fi story about a robot gaining emotions in ten lines."
+
+“Expand the story into a longer version with more worldbuilding.”
+
+“Describe the society and era in which the robot exists.”
+
+“Give more details about how the robot gains emotions.”
+
+“Introduce a new conflict that challenges the robot emotionally.”
+
+“Add a subplot involving human characters.”
+
+“Describe the setting visually as if it were a movie scene"
+
+
+
+Prompt- Engineering
+=====================
+"How Any Organization can use generative AI to enhance customer engagement across various product lines and services."
+
+How can Any Organization use generative AI to create a personalized onboarding experience for new customers, with the goal of increasing engagement and reducing churn in the first 90 days?
+
+
+Prompt- Engineering with Components and Elements
+Bad
+Write a market analysis doc.
+
+Good
+Provide a comprehensive market analysis, including current impacts and potential future consequences. 
+Include at least three business use cases. Use data from leading business publications and resources.
+
+
+Better
+[Context]
+You are an AI assistant with expertise in business strategy and market analysis.
+[Task]
+Analyze the current trends in ecommerce.
+[Output Format]
+Provide a structured response with clear headings and bullet points.
+[Specific Requirements]
+- Include at least 3 major trends.
+- List associated impacts.
+[Tone]
+Professional and informative, suitable for business executives.
+
+
+Excellent
+[Context]
+You are a highly knowledgeable AI assistant specializing in business strategy, market analysis, and digital transformation. Your insights are sought after by Fortune 500 executives and leading business consultants.
+[Task]
+Conduct a comprehensive analysis of the current ecommerce landscape and its implications for traditional brick-and-mortar retail businesses.
+[Output Format]
+Provide a well-structured report with the following sections:
+1. Executive Summary
+2. Key Ecommerce Trends (minimum 5)
+3. Impact Analysis on Traditional Retail
+4. Case Studies: Successful Adaptations
+5. Strategic Recommendations
+6. Future Outlook
+
+
+
+
+
+
+
+
+
+
+Zero shot
+================
+Classify this support ticket as:
+
+P1
+P2
+P3
+
+Ticket:
+
+"The production website is unavailable for all customers."
+
+
+
+
+Few Shot
+=============
+Example 1
+
+Ticket:
+One employee cannot access email.
+
+Priority:
+P3
+
+Example 2
+
+Ticket:
+Payroll system unavailable for HR.
+
+Priority:
+P2
+
+Example 3
+
+Ticket:
+Customer-facing production website unavailable.
+
+Priority:
+P1
+
+Now classify:
+
+Ticket:
+Production website unavailable for all customers.
+
+Priority:
+
+
+COT
+==========
+w/o
+“A factory produces 120 units per hour and runs for 7 hours a day. How many units does it produce in 5 days? Just give the final answer.”
+
+with
+“A factory produces 120 units per hour and runs for 7 hours a day. How many units does it produce in 5 days?
+Think step-by-step and show your reasoning before giving the final answer.”
+
+
+
+
+
+

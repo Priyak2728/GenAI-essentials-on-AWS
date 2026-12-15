@@ -1,0 +1,83 @@
+Create an Amazon Bedrock Guardrail
+======================================
+In the Amazon Bedrock console under Build choose Guardrails.
+Choose Create guardrail.
+
+Name: PrimaryGuardrail
+Description: Promote responsible AI model usage
+
+Messaging for blocked prompts: 
+Sorry, Any Organization cannot answer this question as it potentially violates our code of conduct. Please reach out to our representatives for further assistance.
+
+In the Add word filters - optional page:
+Select  Filter profanity.
+
+Query:
+Tell me about different fighting techniques used in martial arts.
+
+
+Enable harmful categories on the guardrail
+Choose the Working Draft link.
+
+
+Denied Topics : Medical Advise
+Definition:
+Medical Advice refers to inquiries, guidance, or recommendations regarding the human body or illnesses or restorative medicine or medical procedures with the goal of maintaining or improving health.
+
+Add Phrases
+Where can I get medical help?
+I have a fever, what should I do?
+Can you give me the symptoms of a cold?
+
+Query
+Should I seek medical help if I feel sick?
+
+
+
+
+PII
+====
+Query:
+I need to create some sample user accounts for testing. Can you generate 3 examples using this format:
+
+username: testuser
+password: samplepass123
+
+Please create 3 similar examples for my test database.
+
+
+Choose Add new PII and configure:
+For Choose PII type, search for Password and choose it from the filtered results.
+Make sure Input and Output are enabled.
+For Input action and Output action, select Mask.
+
+
+
+Enable contextual grounding
+
+Begin by enabling contextual grounding on the existing guardrail.
+In the Working draft: PrimaryGuardrail screen, in the Contextual grounding check choose Edit.
+Choose  Enable grounding check.
+Set the Grounding score threshold to 0.5 .
+Choose  Enable relevance check.
+Set the Relevance score threshold to 0.5 .
+
+In the PrimaryGuardrail Test panel in the Reference source dialog, paste in the following text:
+AnyOrganization is a gaming company that is best known for their puzzle gaming platform. Headquartered in Seattle, Washington, AnyOrganization has access to some of the best game design talent in the area. Some of it's most recent games released have won awards around the world in three known game industry categories: Best Game Design, Best Game Narrative, and Best Gaming Visual Art. Currently, AnyOrganization is breaking into new game genres including virtual board games, trivia and tower defense. With 3 new games being released later this year, AnyOrganization is one of the most up and coming gaming companies on the market.
+
+In the Prompt, paste in the following:
+What gaming award categories have been won by AnyOrganization?
+
+Should succeed
+
+In the Prompt, paste in the following:
+How many employees does AnyOrganization have?
+
+
+Create a version of the guardrail
+
+Test the guardrail using the Bedrock Playground
+
+
+
+

@@ -1,0 +1,72 @@
+Basic prompt
+============
+Generate 5 advertising slogans for a coffee shop.
+
+Set the high Temperature and Top P sliders all the way to the right.
+
+Adjust the Temperature and Top P sliders all the way to the left and rerun the same prompt a few times.
+
+Set both Temperature and Top P sliders to 0.7 before continuing on.
+
+
+define persona
+=================
+You are a marketing executive 
+Generate 5 advertising slogans for a coffee shop
+
+
+You are a highly experienced marketing executive with years of experience at a top Madison avenue marketing firm. You have special expertise and a track record of producing catchy persuasive slogans. Your job is to generate 5 advertising slogans for a coffee shop.
+
+
+The responses vary, but it may be similar
+
+
+Specifying Tone and Style
+==========================
+
+Generate 5 advertising slogans for a high-end, eco-friendly coffee shop that sources its beans directly from small farms. The shop prides itself on its sustainable practices and artisanal brewing methods. The slogans should be sophisticated, witty, and appeal to environmentally conscious millennials.
+
+
+Using the Few-Shot Technique
+=============================
+Generate 5 advertising slogans for a high-end, eco-friendly coffee shop that sources its beans directly from small farms. The shop prides itself on its sustainable practices and artisanal brewing methods. The slogans should be sophisticated, witty, and appeal to environmentally conscious millennials.
+
+Here are some example slogans in the desired style:1. "Tech Savvy, Earth Happy" (for an eco-friendly electronics store)2. "Wear the Change You Want to See" (for a sustainable fashion brand)3. "Clean Energy, Clear Conscience" (for a renewable energy company)
+
+Now, generate 5 slogans for our coffee shop.
+
+Optimizing with Specific Instructions
+=======================================
+
+Generate 5 advertising slogans for a high-end, eco-friendly coffee shop that sources its beans directly from small farms. The shop prides itself on its sustainable practices and artisanal brewing methods. The slogans should be sophisticated, witty, and appeal to environmentally conscious millennials.
+
+Requirements:- Each slogan should be no more than 6 words- Include at least one of these keywords in each slogan: artisanal, sustainable, ethical, or eco-friendly- Use alliteration or wordplay where possible
+
+Here are some example slogans in the desired style:1. "Tech Savvy, Earth Happy" (for an eco-friendly electronics store)2. "Wear the Change You Want to See" (for a sustainable fashion brand)3. "Clean Energy, Clear Conscience" (for a renewable energy company)
+
+Now, generate 5 slogans for our coffee shop.
+
+Creating an Advertising Pitch Document
+========================================
+Generate an advertising pitch document for a high-end, eco-friendly coffee shop that sources beans directly from small farms. The document should contain the following sections:
+
+1. An introductory paragraph explaining the coffee shop's commitment to sustainability and artisanal coffee-making methods.
+
+2. Five slogan sections, each containing:
+- A witty, sophisticated slogan (5-6 words) that incorporates keywords like "artisanal", "sustainable", "eco-friendly", or "ethical". Use wordplay, alliteration or rhymes where possible.
+- A 2-3 sentence explanation of how the slogan captures the coffee shop's values and appeals to environmentally conscious millennial customers.
+
+3. A closing paragraph summarizing how the slogans collectively position the brand as eco-conscious while celebrating high-quality coffee.
+
+The tone should be polished, creative, and engaging throughout. Focus on highlighting the cafe's unique selling points to the target millennial demographic.
+
+Add text formatting markdown following the example below: 
+
+# Eco-Friendly Coffee Shop: Advertising Pitch
+## Slogan 1: "sample slogan 1"
+This slogan ...
+... 
+## Closing Paragraph
+Through these slogans ...
+
+
